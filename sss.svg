@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="poster-svg" viewBox="0 0 1024 1280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="poster-clip">
+      <rect x="4" y="4" width="1016" height="1272" rx="46" ry="46"/>
+    </clipPath>
+  </defs>
+
+  <!-- ===== poster ===== -->
+  <g id="poster" clip-path="url(#poster-clip)">
+
+    <!-- background plate -->
+    <rect id="bg" x="0" y="0" width="1024" height="1280" fill="#4b4ef8"/>
+
+    <!-- ===== optical bar pattern (the part that wobbles) ===== -->
+    <g id="pattern">
+    <g id="pattern-row-0" class="prow" data-row="0">
+      <g class="barwrap" style="animation-delay:-0.000s"><rect class="bar" id="bar-0-0" data-col="0" data-row="0" x="11.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-0.600s"><rect class="bar" id="bar-1-0" data-col="1" data-row="0" x="75.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-1.200s"><rect class="bar" id="bar-2-0" data-col="2" data-row="0" x="139.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-1.800s"><rect class="bar" id="bar-3-0" data-col="3" data-row="0" x="203.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-2.400s"><rect class="bar" id="bar-4-0" data-col="4" data-row="0" x="267.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-3.000s"><rect class="bar" id="bar-5-0" data-col="5" data-row="0" x="331.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-3.600s"><rect class="bar" id="bar-6-0" data-col="6" data-row="0" x="395.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-4.200s"><rect class="bar" id="bar-7-0" data-col="7" data-row="0" x="459.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-4.800s"><rect class="bar" id="bar-8-0" data-col="8" data-row="0" x="523.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-5.400s"><rect class="bar" id="bar-9-0" data-col="9" data-row="0" x="587.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-6.000s"><rect class="bar" id="bar-10-0" data-col="10" data-row="0" x="651.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-6.600s"><rect class="bar" id="bar-11-0" data-col="11" data-row="0" x="715.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-7.200s"><rect class="bar" id="bar-12-0" data-col="12" data-row="0" x="779.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-7.800s"><rect class="bar" id="bar-13-0" data-col="13" data-row="0" x="843.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-8.400s"><rect class="bar" id="bar-14-0" data-col="14" data-row="0" x="907.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap endbar" style="animation-delay:-9.000s"><rect class="bar" id="bar-15-0" data-col="15" data-row="0" x="971.0" y="560.0" width="42" height="164.0" fill="#57e3a4"/></g>
+    </g>
+    <g id="pattern-row-1" class="prow" data-row="1">
+      <g class="barwrap" style="animation-delay:-0.600s"><rect class="bar" id="bar-1-1" data-col="1" data-row="1" x="75.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-1.800s"><rect class="bar" id="bar-3-1" data-col="3" data-row="1" x="203.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-3.000s"><rect class="bar" id="bar-5-1" data-col="5" data-row="1" x="331.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-4.200s"><rect class="bar" id="bar-7-1" data-col="7" data-row="1" x="459.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-5.400s"><rect class="bar" id="bar-9-1" data-col="9" data-row="1" x="587.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-6.600s"><rect class="bar" id="bar-11-1" data-col="11" data-row="1" x="715.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-7.800s"><rect class="bar" id="bar-13-1" data-col="13" data-row="1" x="843.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap endbar" style="animation-delay:-9.000s"><rect class="bar" id="bar-15-1" data-col="15" data-row="1" x="971.0" y="732.0" width="42" height="164.0" fill="#57e3a4"/></g>
+    </g>
+    <g id="pattern-row-2" class="prow" data-row="2">
+      <g class="barwrap" style="animation-delay:-0.000s"><rect class="bar" id="bar-0-2" data-col="0" data-row="2" x="11.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-1.200s"><rect class="bar" id="bar-2-2" data-col="2" data-row="2" x="139.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-2.400s"><rect class="bar" id="bar-4-2" data-col="4" data-row="2" x="267.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-3.600s"><rect class="bar" id="bar-6-2" data-col="6" data-row="2" x="395.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-4.800s"><rect class="bar" id="bar-8-2" data-col="8" data-row="2" x="523.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-6.000s"><rect class="bar" id="bar-10-2" data-col="10" data-row="2" x="651.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-7.200s"><rect class="bar" id="bar-12-2" data-col="12" data-row="2" x="779.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap endbar" style="animation-delay:-8.400s"><rect class="bar" id="bar-14-2" data-col="14" data-row="2" x="907.0" y="904.0" width="42" height="164.0" fill="#57e3a4"/></g>
+    </g>
+    <g id="pattern-row-3" class="prow" data-row="3">
+      <g class="barwrap" style="animation-delay:-0.600s"><rect class="bar" id="bar-1-3" data-col="1" data-row="3" x="75.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-1.800s"><rect class="bar" id="bar-3-3" data-col="3" data-row="3" x="203.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-3.000s"><rect class="bar" id="bar-5-3" data-col="5" data-row="3" x="331.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-4.200s"><rect class="bar" id="bar-7-3" data-col="7" data-row="3" x="459.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-5.400s"><rect class="bar" id="bar-9-3" data-col="9" data-row="3" x="587.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-6.600s"><rect class="bar" id="bar-11-3" data-col="11" data-row="3" x="715.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap" style="animation-delay:-7.800s"><rect class="bar" id="bar-13-3" data-col="13" data-row="3" x="843.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+      <g class="barwrap endbar" style="animation-delay:-9.000s"><rect class="bar" id="bar-15-3" data-col="15" data-row="3" x="971.0" y="1076.0" width="42" height="164.0" fill="#57e3a4"/></g>
+    </g>
+    </g>
+
+    <!-- ===== headline type ===== -->
+    <g id="title" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#f6a290">
+      <text id="title-sss"  x="58" y="292" font-size="188" font-weight="800"
+            letter-spacing="-5">SSS 2026</text>
+      <text id="title-info" x="60" y="420" font-size="104" font-weight="700"
+            letter-spacing="-2">June 12-14 // </text>
+      <g id="city-wrap"><text id="title-city" x="683" y="420" font-size="104" font-weight="700"
+            letter-spacing="-2">Sofia</text></g>
+    </g>
+
+  </g>
+
+  <!-- resonator wordmark — fixed bottom-right, never animates (the one stable element) -->
+  <svg id="reson-mark" x="840" y="1221" width="154" height="29" viewBox="115 122 1058 200"><style>#reson-mark path[data-color="1"]{fill:#ffffff}#reson-mark path[data-color="2"]{fill:#e9ebff}</style>
+    <g>
+        <path d="M180.89 212.97h-4.67c-5.39 0-10.83.68-15.77 2.61-8.73 3.37-12.35 10.22-12.35 10.22v-11.71a1.1 1.1 0 0 0-1.09-1.12h-25.89c-.63 0-1.12.49-1.12 1.12v96.15c0 .61.49 1.1 1.12 1.1h25.89c.6 0 1.09-.49 1.09-1.1v-42.31c0-15.52 12.6-28.11 28.12-28.11h4.67c.61 0 1.1-.49 1.1-1.12v-24.61c0-.63-.5-1.12-1.1-1.12" fill="#5a32ff" data-color="1"></path>
+        <path d="M260.53 184.94v-.08c0-15.59-3.34-25.52-10.51-34.8-10.5-13.59-27.29-21.41-43.42-21.41h-85.48c-.63 0-1.12.49-1.12 1.1v65.56c0 .63.49 1.12 1.12 1.12h25.89c.6 0 1.09-.49 1.09-1.12V156.6c0-.62.5-1.12 1.1-1.12h54.65c15.39 0 28.27 13.43 28.58 28.82.29 15.75-12.43 28.65-28.13 28.65h-4.66c-.61 0-1.1.49-1.1 1.12v24.63c0 .61.49 1.1 1.1 1.1h4.66c15.54 0 28.13 12.6 28.13 28.13v42.29c0 .61.49 1.1 1.1 1.1h25.88c.63 0 1.12-.49 1.12-1.1v-41.31c0-8.63-1.84-17.91-6.25-25.31-5.88-9.83-14.38-15.26-21.51-17.21 7.25-1.79 15.95-7.44 21.14-16.11 4.1-6.9 6.62-15.69 6.62-25.35Z" fill="#5a32ff" data-color="1"></path>
+        <path d="M366.54 182.38h15.48v13.44c5.44-10.88 14.29-15.81 26.18-15.81 3.42 0 6.81.35 10.72 1.35l-1.54 15.83c-3.22-1.02-6.28-1.54-9.52-1.54-13.58 0-24.99 9.01-24.99 29.6v48.29h-16.33z" fill="#555555" data-color="2"></path>
+        <path d="M1107.63 182.38h15.49v13.44c5.42-10.88 14.27-15.81 26.18-15.81 3.4 0 6.79.35 10.7 1.35l-1.51 15.83c-3.25-1.02-6.3-1.54-9.53-1.54-13.63 0-25.01 9.01-25.01 29.6v48.29h-16.32z" fill="#555555" data-color="2"></path>
+        <path d="M471.99 260.61c-20.25 0-29.58-12.08-31.97-26.03h23.05v-14.1h-23.05c2.35-12.92 10.91-22.79 23.05-25.24v-14.71c-24.18 2.77-40.06 22.06-40.06 47.07s14.12 47.95 48.63 47.95c16.15 0 30.95-6.28 39.11-12.75l-6.97-12.41c-8.33 6.12-20.93 10.21-31.8 10.21Z" fill="#555555" data-color="2"></path>
+        <path d="M473.26 180.35v14.57c12.6 1.67 22.13 10.97 23.04 25.56h-23.04v14.1h39.38c.17-2.2.51-4.59.51-8.33 0-27.3-16.7-44.12-39.89-45.89Z" fill="#555555" data-color="2"></path>
+        <path d="M646.71 260.29c-15.11-2.58-26.28-16.28-26.28-32.5s11.18-29.58 26.28-32.18v-15.35c-25.43 2.45-42.77 22.98-42.77 47.53s17.34 45.28 42.77 47.7z" fill="#555555" data-color="2"></path>
+        <path d="M656.9 180.24v15.35c15.2 2.52 26.45 16.22 26.45 32.2s-11.25 30.02-26.45 32.54v15.19c25.37-2.37 42.77-22.63 42.77-47.72s-17.4-45.14-42.77-47.55Z" fill="#555555" data-color="2"></path>
+        <path d="M860.29 260.24c-15.58-2.73-25.1-16.34-25.1-32.28s9.52-29.54 25.1-32.3v-15.29c-24.13 1.91-41.57 21.1-41.57 46.9s17.44 46.24 41.57 48.27v-15.31Z" fill="#555555" data-color="2"></path>
+        <path d="M896.42 182.38v13.27c-6.7-8.12-15.46-13.46-25.94-14.98v14.76c16.55 2.08 26.96 16.05 26.96 32.35s-10.42 30.61-26.96 32.69v14.8c10.52-1.44 19.37-6.54 25.94-14.67v12.92h15.66v-91.16h-15.66z" fill="#555555" data-color="2"></path>
+        <path d="M565.08 194.11c4.68 1.39 9.28 4.34 12.85 9.52l10.36-9.85c-5.2-8.18-14.04-12.68-23.21-14.01v14.33Z" fill="#555555" data-color="2"></path>
+        <path d="M543.58 226.93c2.88 1.54 7.1 3.3 11.31 5.09v-16.26c-.66-.31-1.33-.61-1.95-.89-5.79-2.73-7.67-6.98-7.67-10.72 0-4.93 3.26-9.49 9.62-10.7V179.6c-15.69 1.65-25.26 12.01-25.26 25.24 0 8.33 4.25 16.83 13.95 22.1Z" fill="#555555" data-color="2"></path>
+        <path d="M554.89 260.99c-6.94-1.1-14.34-5.42-19.12-14.16l-11.75 9.01c6.91 12.72 19.04 18.75 30.87 19.6v-14.46Z" fill="#555555" data-color="2"></path>
+        <path d="M575.21 224.9c-3.15-1.65-6.66-3.22-10.13-4.74v16.41c.36.19.78.38 1.12.57 4.74 2.54 8.33 6.11 8.33 11.56 0 4.99-3.47 9.58-9.45 11.58v14.69c15.52-2.63 25.6-13.78 25.6-27.11 0-10.88-5.96-18.03-15.47-22.95Z" fill="#555555" data-color="2"></path>
+        <path d="M1035.11 260.29c-15.11-2.58-26.28-16.28-26.28-32.5s11.17-29.58 26.28-32.18v-15.35c-25.43 2.45-42.77 22.98-42.77 47.53s17.35 45.28 42.77 47.7z" fill="#555555" data-color="2"></path>
+        <path d="M1045.3 180.24v15.35c15.19 2.52 26.45 16.22 26.45 32.2s-11.26 30.02-26.45 32.54v15.19c25.36-2.37 42.79-22.63 42.79-47.72s-17.42-45.14-42.79-47.55Z" fill="#555555" data-color="2"></path>
+        <path d="M764.12 180.01c-7.03 0-13.3 1.69-18.46 4.76v15.37c4.1-3.18 9.22-5.01 15.07-5.01 13.25 0 23.28 9.36 23.28 27.73v50.68h16.17v-55.27c0-26.02-17.17-38.25-36.05-38.25h-.01Z" fill="#555555" data-color="2"></path>
+        <path fill="#555555" d="M735.47 182.38h-16.24v91.15h16.32v-33.9h-.08z" data-color="2"></path>
+        <path d="M980.1 255.51c-4.93 3.06-10.53 5.28-16.34 5.28-10.87 0-14.78-6.98-14.78-18.03l-.04-92.69h-15.96l-.15 91.49c0 21.26 9.36 34.17 29.07 34.17 8.67 0 17.69-2.54 24.32-7.64z" fill="#555555" data-color="2"></path>
+        <path fill="#555555" d="M981.29 182.38v13.95h-22.18v-13.95z" data-color="2"></path>
+    </g>
+</svg>
+</svg>

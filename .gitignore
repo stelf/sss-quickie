@@ -1,0 +1,6 @@
+.DS_Store
+.wrangler/
+# generated deploy staging (copies of root files)
+dist/
+# 150MB screen capture — over GitHub's 100MB file limit
+sss-4.mov
