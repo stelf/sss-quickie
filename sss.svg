@@ -66,11 +66,11 @@
 
     <!-- ===== headline type ===== -->
     <g id="title" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#f6a290">
-      <text id="title-sss"  x="58" y="292" font-size="188" font-weight="800"
+      <text id="title-sss"  x="72" y="292" font-size="188" font-weight="800"
             letter-spacing="-5">SSS 2026</text>
-      <text id="title-info" x="60" y="420" font-size="104" font-weight="700"
+      <text id="title-info" x="72" y="420" font-size="104" font-weight="700"
             letter-spacing="-2">June 12-14 // </text>
-      <g id="city-wrap"><text id="title-city" x="683" y="420" font-size="104" font-weight="700"
+      <g id="city-wrap"><text id="title-city" x="723" y="420" font-size="104" font-weight="700"
             letter-spacing="-2">Sofia</text></g>
     </g>
 

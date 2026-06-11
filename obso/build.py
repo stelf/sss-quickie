@@ -13,6 +13,9 @@ import os, shutil
 W, H      = 1024, 1280
 MARGIN    = 4
 RX        = 46
+TITLE_SAFE_LEFT  = 72
+TITLE_SAFE_RIGHT = 952
+TITLE_CITY_GAP   = 28
 BLUE      = "#4b4ef8"   # background
 PINK      = "#f6a290"   # type
 GREEN     = "#57e3a4"   # pattern bars
@@ -93,11 +96,11 @@ def build_svg(standalone=True):
 
     <!-- ===== headline type ===== -->
     <g id="title" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="{PINK}">
-      <text id="title-sss"  x="58" y="292" font-size="188" font-weight="800"
+      <text id="title-sss"  x="{TITLE_SAFE_LEFT}" y="292" font-size="188" font-weight="800"
             letter-spacing="-5">SSS 2026</text>
-      <text id="title-info" x="60" y="420" font-size="104" font-weight="700"
+      <text id="title-info" x="{TITLE_SAFE_LEFT}" y="420" font-size="104" font-weight="700"
             letter-spacing="-2">June 12-14 // </text>
-      <g id="city-wrap"><text id="title-city" x="683" y="420" font-size="104" font-weight="700"
+      <g id="city-wrap"><text id="title-city" x="723" y="420" font-size="104" font-weight="700"
             letter-spacing="-2">Sofia</text></g>
     </g>
 
@@ -126,7 +129,7 @@ HTML = r'''<!doctype html>
   body { display: grid; grid-template-columns: 1fr 320px; min-height: 100vh; }
 
   #stage { display: grid; place-items: center; padding: 24px; overflow: hidden; }
-  #poster-svg { width: min(78vh, 100%); height: auto;
+  #poster-svg { width: min(70vh, 100%); height: auto;
     filter: drop-shadow(0 30px 80px rgba(75,78,248,.35)); }
 
   .bar  { transform-box: fill-box; transform-origin: center bottom; will-change: transform; }
@@ -155,7 +158,7 @@ HTML = r'''<!doctype html>
      end bars are excluded — they belong to the chord dip below. */
   .barwrap { transform-box: fill-box; }
   /* strings pad -> bars wind slowly left & right; odd rows wind the OPPOSITE way (weave) */
-  #pattern.sway .barwrap:not(.endbar) { animation: barWind 18s ease-in-out infinite; }
+  #pattern.sway .barwrap:not(.endbar) { animation: barWind 19.2s ease-in-out infinite; }
   #pattern.sway .prow[data-row="1"] .barwrap:not(.endbar),
   #pattern.sway .prow[data-row="3"] .barwrap:not(.endbar) { animation-direction: reverse; }
   @keyframes barWind { 0%,100% { transform: translateX(-9px); } 50% { transform: translateX(9px); } }
@@ -266,10 +269,13 @@ const titleS    = document.getElementById('title-sss');
 const titleI    = document.getElementById('title-info');
 const titleCity = document.getElementById('title-city');
 const cityWrap  = document.getElementById('city-wrap');
-titleCity.setAttribute('x', 60 + titleI.getComputedTextLength());   // place "Sofia" right after the rest
+titleCity.setAttribute('x', 100 + titleI.getComputedTextLength());   // place "Sofia" after the date separator
 const patternG  = document.getElementById('pattern');
 const posterG   = document.getElementById('poster');
 const NUMCOLS   = 16;
+const LOOP_SECONDS = 76.8;       // 40 Strudel cycles at 31.25 cpm, 4 visual sway cycles
+const LOOP_WARMUP_SECONDS = LOOP_SECONDS;
+const RENDER_MODE = location.hash.includes('render');
 
 bars.forEach(b => { b._col = +b.dataset.col; b._row = +b.dataset.row; });
 
@@ -300,10 +306,16 @@ let lfoAmt = 0, lfoTarget = 0;
 let titleHit = 0;            // manual-stab title shimmer
 
 // kick steps the SSS title to a new position each hit
-const TITLE_POS = [[0,0],[30,-8],[-26,7],[14,12],[-36,-5],[22,-12],[-14,9],[28,3]];
+const TITLE_POS = [[0,0],[16,0],[-14,0],[10,0],[-18,0],[14,0],[-10,0],[18,0]];
 let kickStep = 0, tkx = 0, tky = 0, tkTargetX = 0, tkTargetY = 0, titlePunch = 0;
+let rngState = 0x5eed2026;
 
 const now = () => performance.now() / 1000;
+function seededRandom() {
+  rngState = (rngState * 1664525 + 1013904223) >>> 0;
+  return rngState / 0x100000000;
+}
+const rand = () => RENDER_MODE ? seededRandom() : Math.random();
 
 function fireStab(note, vel, hitTitle = true) {
   const col = ((note % NUMCOLS) + NUMCOLS) % NUMCOLS;
@@ -337,9 +349,9 @@ function firePump(vel) {                          // bass -> green-bar pump + "S
   bumpCity();
 }
 function fireKick(vel) {                          // kick -> SSS sometimes jumps to a new position
-  if (Math.random() < 0.5) {                      // half the kicks move it; otherwise it stays — sparse, not mechanical
+  if (rand() < 0.5) {                             // half the kicks move it; otherwise it stays — sparse, not mechanical
     kickStep = (kickStep + 1) % TITLE_POS.length;
-    tkTargetX = TITLE_POS[kickStep][0] * (0.7 + vel) + 18;   // bias right — SSS drifts rightward and travels more
+    tkTargetX = TITLE_POS[kickStep][0] * (0.7 + vel) - 2;     // compact travel keeps the title inside the poster
     tkTargetY = 0;                                           // left-right only — no vertical travel
   }
   titlePunch = Math.min(1.4, titlePunch + vel);
@@ -543,7 +555,7 @@ function route(hap) {
     case ORB.kick: fireKick(0.95);                              webmidiOut(0x99, 36, 112); break;
     case ORB.bass: firePump(0.85);                              webmidiOut(0x90, 31, 96);  break;
     case ORB.stab: { flashPoster(); dipEnd(); const n = noteNum(v.note); webmidiOut(0x91, n & 127, 96); } break;  // hue blink + end-bar dip
-    case ORB.fuss: fireStab(Math.random() * 16 | 0, 0.45, false); webmidiOut(0x92, 75, 46); break;  // random col, no title
+    case ORB.fuss: fireStab(rand() * 16 | 0, 0.45, false); webmidiOut(0x92, 75, 46); break;  // random col, no title
     // pad (orbit 5): audible bed only, no wobble
   }
   livedot.classList.add('live');
@@ -677,7 +689,7 @@ addEventListener('keydown', e => {
 });
 
 // open with #auto to start immediately (used for testing; needs autoplay allowed)
-if (location.hash === '#auto') setTimeout(() => transport.click(), 150);
+if (location.hash.includes('auto') || RENDER_MODE) setTimeout(() => transport.click(), 150);
 </script>
 </body>
 </html>'''

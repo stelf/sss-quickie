@@ -27,6 +27,34 @@ Open <http://localhost:3333/sss.html> in **Chrome/Edge** and hit **▶ play**.
 Toggle kick / bass / chord / fuss / strings live. Spacebar = manual stab.
 (Append `#auto` to the URL to start immediately.)
 
+## Export a seamless MP4 loop
+The checked-in `sss-4.mp4` is an exported artifact, not a reproducible build output.
+Its metadata shows a 60 fps H.264/AAC MP4 encoded by FFmpeg/libx264.
+
+For a clean loop, open the deterministic render URL:
+
+```sh
+python3 -m http.server 3333
+open 'http://localhost:3333/sss.html#render'
+```
+
+`#render` auto-starts playback, uses seeded visual randomness, and aligns the loop to
+`76.8s`: exactly 40 Strudel cycles at `31.25 cpm` and exactly four `19.2s` bar-sway cycles.
+Record at least `153.6s` from page load, then trim the second loop so delay/reverb tails are
+already in steady state:
+
+```sh
+ffmpeg -i capture.mov \
+  -filter_complex "[0:v]trim=start=76.8:duration=76.8,setpts=PTS-STARTPTS,fps=60,format=yuv420p[v];[0:a]atrim=start=76.8:duration=76.8,asetpts=PTS-STARTPTS[a]" \
+  -map "[v]" -map "[a]" \
+  -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p \
+  -c:a aac -b:a 192k -movflags +faststart \
+  sss-loop.mp4
+```
+
+The important part is the trim window: `76.8s` to `153.6s`. Starting at the second loop makes
+the audio tail and the visual state match at the join.
+
 ## Run it (external Strudel via WebMIDI)
 1. macOS: *Audio MIDI Setup → IAC Driver → “Device is online”.*
 2. Serve + open `sss.html`, pick `IAC Driver Bus 1` as the input.
